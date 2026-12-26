@@ -1,0 +1,21 @@
+{
+ "files": 40,
+ "deliveries": 44,
+ "duplicate_deliveries_skipped": 4,
+ "files_ok": 38,
+ "rows_in_good_files": 7600,
+ "rows_out": 7447,
+ "rows_rejected": 153,
+ "rows_accounted_for": true,
+ "rows_in_curated_store": 7447,
+ "no_double_writes": true,
+ "broken_files": 1,
+ "broken_files_to_dlq": 1,
+ "files_recovered_by_retry": 2,
+ "files_failed_after_retries": 1,
+ "dlq_messages": 2,
+ "seconds": 1.86,
+ "files_per_second": 20.4,
+ "rows_per_second": 4003,
+ "ran_against": "moto (local AWS mock), not a real AWS account"
+}
